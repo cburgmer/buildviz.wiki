@@ -10,3 +10,12 @@ $ find . -name "*.xml" -exec xmllint --xpath "testsuites/*| testsuite" {} + \
   > joined_xml
 $ mv joined_xml joined.xml # Avoid the output being mixed up with the input
 ```
+
+Or if all you have is basic Unix commands: https://gist.github.com/cburgmer/adefa258c967613baf9f
+
+### Can I have the standalone JAR, please?
+
+```sh
+$ ./lein ring uberjar
+$ java -jar target/buildviz-*-standalone.jar
+```
