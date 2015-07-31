@@ -16,7 +16,6 @@ Or if all you have is basic Unix commands: https://gist.github.com/cburgmer/adef
 ### Can I have the standalone JAR, please?
 
 ```sh
-$ ./lein npm install
 $ ./lein ring uberjar
 $ java -jar target/buildviz-*-standalone.jar
 ```
