@@ -19,3 +19,9 @@ Or if all you have is basic Unix commands: https://gist.github.com/cburgmer/adef
 $ ./lein ring uberjar
 $ java -jar target/buildviz-*-standalone.jar
 ```
+
+### Also can I run the Go.cd sync script from the standalone?
+
+```sh
+$ java -cp target/buildviz-*-standalone.jar buildviz.gosync
+```
