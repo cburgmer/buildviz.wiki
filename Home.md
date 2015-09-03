@@ -25,3 +25,9 @@ $ java -jar target/buildviz-*-standalone.jar
 ```sh
 $ java -cp target/buildviz-*-standalone.jar buildviz.gosync
 ```
+
+### I'd like to change the port
+
+```sh
+PORT=4000 java -jar target/buildviz-*-standalone.jar
+```
