@@ -16,5 +16,12 @@ Or if all you have is basic Unix commands: https://gist.github.com/cburgmer/adef
 ### I'd like to change the port
 
 ```sh
-PORT=4000 java -jar target/buildviz-*-standalone.jar
+PORT=4000 java -jar buildviz-*-standalone.jar
+```
+
+### ... the directory where the data is stored
+
+_In upcoming 0.5.0_
+```sh
+BUILDVIZ_DATA_DIR=/my/directory java -jar buildviz-*-standalone.jar
 ```
