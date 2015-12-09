@@ -2,7 +2,7 @@
 
 ### How can I upload multiple JUnit XML files?
 
-Generate a joint XML file. 
+Generate a joint XML file, then upload that file. 
 
 ```sh
 $ find . -name "*.xml" -exec xmllint --xpath "testsuites/*| testsuite" {} + \
