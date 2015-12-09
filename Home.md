@@ -27,7 +27,6 @@ BUILDVIZ_DATA_DIR=/my/directory java -jar buildviz-*-standalone.jar
 
 ### ... the title it is showing
 
-_In upcoming 0.6.0_
 ```sh
-BUILDVIZ_PIPELINE_NAME="Yolo" java -jar buildviz-*-standalone.jar
+BUILDVIZ_PIPELINE_NAME="My Project" java -jar buildviz-*-standalone.jar
 ```
