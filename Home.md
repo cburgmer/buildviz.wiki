@@ -1,5 +1,25 @@
 # FAQ
 
+### Help, my tests don't generate JUnit XML!
+
+*(Starting with 0.8.0)* Buildviz can take in test results in a simple JSON format:
+
+```json
+[
+    {
+        "name": "My test suite",
+        "children": [
+            {
+                "classname": "My class under test",
+                "name": "My test",
+                "runtime": 42,
+                "status": "fail"
+            }
+        ]
+    }
+]
+```
+
 ### How can I upload multiple JUnit XML files?
 
 Generate a joint XML file, then upload that file. 
