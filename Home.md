@@ -20,6 +20,8 @@
 ]
 ```
 
+Please don't forget the appropriate header: `Content-Type: application/json`.
+
 ### How can I upload multiple JUnit XML files?
 
 Generate a joint XML file, then upload that file. 
