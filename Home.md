@@ -6,7 +6,7 @@
 
 ### What do I need to know about the Go.cd build sync?
 
-Individual pipeline stages will by default be synced as jobs, and thus multiple Go.cd jobs of a single stage will be aggregated together. This can be configured, see `--help` for details. To have the job pick up test results the JUnit XML report file [needs to be published](https://www.go.cd/documentation/user/current/configuration/dev_upload_test_report.html).
+Individual pipeline stages will by default be synced as jobs, and thus multiple Go.cd jobs of a single stage will be aggregated together. This can be configured, see `--help` for details. To have the sync pick up test results, the JUnit XML report file [needs to be published](https://www.go.cd/documentation/user/current/configuration/dev_upload_test_report.html).
 
 ### Help, my tests don't generate JUnit XML!
 
