@@ -2,7 +2,7 @@
 
 ### What do I need to know about the Jenkins build sync?
 
-*(Starting with 0.8.0)* The sync job will automatically pick up all builds (see `--help` for the sync start date). Test results published via Jenkins' *Publish JUnit test result report* option will be synced. Git repositories and build parameters as offered by the [Parameterized Trigger Plugin](https://wiki.jenkins-ci.org/display/JENKINS/Parameterized+Trigger+Plugin) will be acknowledged as build inputs (to detect flaky builds).
+The sync job will automatically pick up all builds (see `--help` for the sync start date). Test results published via Jenkins' *Publish JUnit test result report* option will be synced. Git repositories and build parameters as offered by the [Parameterized Trigger Plugin](https://wiki.jenkins-ci.org/display/JENKINS/Parameterized+Trigger+Plugin) will be acknowledged as build inputs (to detect flaky builds).
 
 ### What do I need to know about the Go.cd build sync?
 
@@ -10,7 +10,7 @@ Individual pipeline stages will by default be synced as jobs, and thus multiple 
 
 ### Help, my tests don't generate JUnit XML!
 
-*(Starting with 0.8.0)* Buildviz can take in test results in a simple JSON format:
+Buildviz can take in test results in a simple JSON format:
 
 ```json
 [
