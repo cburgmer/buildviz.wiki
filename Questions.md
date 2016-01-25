@@ -48,7 +48,7 @@ A failing test can be a false or a true positive. We want to minimise the former
 
 A flaky job (same input different output) is a direct result of an uncontrolled dependency. If the changing state of the dependency is a welcomed one, the input should be declared to buildviz. Most likely though the dependency is intended to be stable and yield reproducible results but does not do so. 
 
-While quite often there is no easy path leading to the source of the flakiness, software and most of the hardware are pretty reliable, so the source of seemingly nondeterministic behaviour most often stems from a fault in the design/implementation of the underlying system (in other words "is just a simple user error").
+While quite often there is no easy path leading to the source of the flakiness, software and most of the hardware are pretty reliable, so the source of seemingly nondeterministic behaviour most often stems from a fault in the design/implementation of the underlying system being built (in other words "is just a simple user error").
 
 Also see [Which tests provide questionable value and will probably be trusted the least?](#which-tests-provide-questionable-value-and-will-probably-be-trusted-the-least).
 
