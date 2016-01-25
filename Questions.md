@@ -42,7 +42,7 @@ and
 
 A failing test can be a false or a true positive. We want to minimise the former and maximise the latter. A job that fails often is either inherently badly built, or just really efficient. Either way, it probably makes sense to understand the underlying source for the failures.
 
-# Stability
+## Stability
 
 ### Where are implicit dependencies not made obvious?
 
