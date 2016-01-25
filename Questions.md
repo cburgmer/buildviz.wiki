@@ -36,6 +36,24 @@ A failing test or build will need time to be understood and investigated. This i
 
 Similar to [How much are we stopping the pipeline?](#how-much-are-we-stopping-the-pipeline), most if not all failures need manual intervention, cutting into development time. Some of the more often failing jobs might be exposing underlying issues. One thing is fore sure: If the job fails too often for no good reason, folks will start just re-running it in the hope it passes next time. It only goes downhill from there.
 
+### Where are the biggest quality issues?
+and
 ### Where do we receive either not so valuable or actually very valuable feedback?
 
 A failing test can be a false or a true positive. We want to minimise the former and maximise the latter. A job that fails often is either inherently badly built, or just really efficient. Either way, it probably makes sense to understand the underlying source for the failures.
+
+# Stability
+
+### Where are implicit dependencies not made obvious?
+
+A flaky job (same input different output) is a direct result of an uncontrolled dependency. If the changing state of the dependency is a welcomed one, the input should be declared to buildviz. Most likely though the dependency is intended to be stable and yield reproducible results but does not do so. 
+
+While quite often there is no easy path leading to the source of the flakiness, software and most of the hardware are pretty reliable, so the source of seemingly nondeterministic behaviour most often stems from a fault in the design/implementation of the underlying system (in other words "is just a simple user error").
+
+Also see [Which tests provide questionable value and will probably be trusted the least?](#which-tests-provide-questionable-value-and-will-probably-be-trusted-the-least).
+
+### Which tests provide questionable value and will probably be trusted the least?
+
+Flaky tests quickly undermine the credibility of your test setup (["Broken Window syndrome"](https://pragprog.com/the-pragmatic-programmer/extracts/software-entropy)), cut into development time and delay possibly important changes (e.g. hotfixes). In short: there's nothing good coming out of a flaky test. 
+
+Reasons for flakiness can be manifold: random test data, date/time issues, infrastructure availability, latency, manual intervention, uncontrollable third-party changes... If the test proves hard to fix, consider removing it.
