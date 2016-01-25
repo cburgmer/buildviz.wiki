@@ -1,0 +1,30 @@
+# Questions buildviz is trying to answer
+
+This page adds some background to the graphs offered by buildviz. As they are linked from within the tool, please only change the title of the following questions if you are willing to make a pull request :) Do feel free though to extend the answers and provide your own experience.
+
+## Runtime
+
+### When are we getting final feedback on changes?
+
+Continuous Integration and Continuous Delivery both stress the importance of a rapid feedback loop (http://www.martinfowler.com/articles/continuousIntegration.html#KeepTheBuildFast). We only know if a change is any good once it passed all our checks and gates. The faster your pipeline does that, the faster you can move on.
+
+### Has a job gotten considerably slower?
+
+One job's runtime can have a big impact on the overall pipeline's speed (see [When are we getting final feedback on changes?](#when-are-we-getting-final-feedback-on-changes)), especially if it is a bottleneck. Having an eye on which part is getting slower will help mitigating the creeping slowdown of the pipeline.
+
+### Has a job gotten suspiciously fast?
+
+One job starting to become fast very quick might be a godsend, or just a broken configuration.
+
+## Failure
+
+### How much are we stopping the pipeline?
+
+Failing builds require our manual intervention, pausing and delaying the things we are currently working on. A breaking build commonly halts the pipeline, preventing further testing of any subsequent changes.
+
+While failing builds and tests provide a massively important value, too many failures might indicate a deeper issue.
+
+### How quickly can we resume the pipeline after failure?
+
+A failing test or build will need time to be understood and investigated. This is then followed by time to fix the issue and then by the re-run of the job and all previous stages which add on to the overall time. If this process takes too long, not only does it take up much of the inspecting party's time but will also impede any other users of the pipeline.
+
