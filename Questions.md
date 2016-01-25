@@ -18,6 +18,10 @@ One job starting to become fast very quick might be a godsend, or just a broken 
 
 ## Failure
 
+### What is the general health of the build system?
+
+A broken build means something is wrong. While broken production code is going to introduce a bug once gone live, broken test implementation on the other hand means one sanity check less, and over time less trust in the build/test system (["Broken Window syndrome"](https://pragprog.com/the-pragmatic-programmer/extracts/software-entropy)). Either way, [fix broken builds immediately](http://www.martinfowler.com/articles/continuousIntegration.html#FixBrokenBuildsImmediately).
+
 ### How much are we stopping the pipeline?
 
 Failing builds require our manual intervention, pausing and delaying the things we are currently working on. A breaking build commonly halts the pipeline, preventing further testing of any subsequent changes.
@@ -28,3 +32,6 @@ While failing builds and tests provide a massively important value, too many fai
 
 A failing test or build will need time to be understood and investigated. This is then followed by time to fix the issue and then by the re-run of the job and all previous stages which add on to the overall time. If this process takes too long, not only does it take up much of the inspecting party's time but will also impede any other users of the pipeline.
 
+### What needs most manual intervention?
+
+Similar to [How much are we stopping the pipeline?](#how-much-are-we-stopping-the-pipeline), most if not all failures need manual intervention, cutting into development time. Some of the more often failing jobs might be exposing underlying issues. One thing is fore sure: If the job fails too often for no good reason, folks will start just re-running it in the hope it passes next time. It only goes downhill from there.
