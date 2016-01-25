@@ -35,3 +35,7 @@ A failing test or build will need time to be understood and investigated. This i
 ### What needs most manual intervention?
 
 Similar to [How much are we stopping the pipeline?](#how-much-are-we-stopping-the-pipeline), most if not all failures need manual intervention, cutting into development time. Some of the more often failing jobs might be exposing underlying issues. One thing is fore sure: If the job fails too often for no good reason, folks will start just re-running it in the hope it passes next time. It only goes downhill from there.
+
+### Where do we receive either not so valuable or actually very valuable feedback?
+
+A failing test can be a false or a true positive. We want to minimise the former and maximise the latter. A job that fails often is either inherently badly built, or just really efficient. Either way, it probably makes sense to understand the underlying source for the failures.
