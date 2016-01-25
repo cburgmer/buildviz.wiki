@@ -6,7 +6,7 @@ This page adds some background to the graphs offered by buildviz. As they are li
 
 ### When are we getting final feedback on changes?
 
-Continuous Integration and Continuous Delivery both stress the importance of a rapid feedback loop (http://www.martinfowler.com/articles/continuousIntegration.html#KeepTheBuildFast). We only know if a change is any good once it passed all our checks and gates. The faster your pipeline does that, the faster you can move on.
+Continuous Integration and Continuous Delivery both stress the importance of a [rapid feedback loop](http://www.martinfowler.com/articles/continuousIntegration.html#KeepTheBuildFast). We only know if a change is any good once it passed all our checks and gates. The faster your pipeline does that, the faster you can move on.
 
 ### Has a job gotten considerably slower?
 
@@ -51,6 +51,12 @@ A flaky job (same input different output) is a direct result of an uncontrolled 
 While quite often there is no easy path leading to the source of the flakiness, software and most of the hardware are pretty reliable, so the source of seemingly nondeterministic behaviour most often stems from a fault in the design/implementation of the underlying system being built (in other words "is just a simple user error").
 
 Also see [Which tests provide questionable value and will probably be trusted the least?](#which-tests-provide-questionable-value-and-will-probably-be-trusted-the-least).
+
+### Which jobs will probably be trusted the least?
+
+Flaky jobs are quickly abandoned mentally by teams ([The Boy Who Cried Wolf](https://en.wikipedia.org/wiki/The_Boy_Who_Cried_Wolf)). Worst case scenario: the smoke test after a live deployment has been red on an off, and is now ignored by the team.
+
+A massively flaky job can even provide a net-negative value, as it influences the perception of the whole pipeline and radiate to other jobs. There is not much choice, either remove the job or invest time for a fix.
 
 ### Which tests provide questionable value and will probably be trusted the least?
 
