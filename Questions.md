@@ -16,6 +16,12 @@ One job's runtime can have a big impact on the overall pipeline's speed (see [Wh
 
 One job starting to become fast very quick might be a godsend, or just a broken configuration.
 
+### Where are multiple changes possibly queuing up for processing?
+
+A bottleneck in the pipeline might make more than one change queue up, thus having multiple changes passing through once the job gets free again. If the build subsequently fails it gets harder to reason about what change introduced the failure. 
+
+A simplified calculation: With one change, the reason for failure might be a 50/50 bet on either the change itself or rather outer factors, whereas with two changes packed together you are less likely to debug the right cause in the first place (33/33/33 possibility).
+
 ## Failure
 
 ### What is the general health of the build system?
