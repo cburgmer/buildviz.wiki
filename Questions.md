@@ -18,7 +18,7 @@ One job starting to become fast very quick might be a godsend, or just a broken 
 
 ### Where is time wasted in the pipeline?
 
-...
+Slow builds can be annoying, when we impatiently wait for the results. Worse than that though are those cases where a changeset is waiting in between two chained builds, after the first has already finished, but is waiting to be picked up by the next. Those [wait times can point to bottlenecks](https://en.wikipedia.org/wiki/Bottleneck_%28production%29#Wait_times). Showing those wait times will bring this otherwise hidden waste to our attention. As most build tools support steps being triggered multiple times in parallel, the reason for such waits might rather stem from a local resource that cannot support more than one change (e.g. code deployed to a fixed environment).
 
 ### Where are multiple changes possibly queuing up for processing?
 
