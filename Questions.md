@@ -76,7 +76,7 @@ Also see [Which tests provide questionable value and will probably be trusted th
 
 ### Which jobs will probably be trusted the least?
 
-Flaky jobs are quickly abandoned mentally by teams ([The Boy Who Cried Wolf](https://en.wikipedia.org/wiki/The_Boy_Who_Cried_Wolf)). Worst case scenario: the smoke test after a live deployment has been red on an off, and is now ignored by the team.
+Flaky jobs are quickly abandoned mentally by teams. Just like the story about [the Boy Who Cried Wolf](https://en.wikipedia.org/wiki/The_Boy_Who_Cried_Wolf), a build that screams "fail" two times without reason will not be believed the third time. Worst case scenario: the smoke test after a live deployment has been red on an off, and is now ignored by the team.
 
 A massively flaky job can even provide a net-negative value, as it influences the perception of the whole pipeline and radiate to other jobs. There is not much choice, either remove the job or invest time for a fix.
 
