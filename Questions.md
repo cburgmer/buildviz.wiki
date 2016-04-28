@@ -16,11 +16,27 @@ One job's runtime can have a big impact on the overall pipeline's speed (see [Wh
 
 One job starting to become fast very quick might be a godsend, or just a broken configuration.
 
+### Where is time wasted in the pipeline?
+
+...
+
 ### Where are multiple changes possibly queuing up for processing?
 
 A bottleneck in the pipeline might make more than one change queue up, thus having multiple changes passing through once the job gets free again. If the build subsequently fails it gets harder to reason about what change introduced the failure. 
 
 A simplified calculation: With one change, the reason for failure might be a 50/50 bet on either the change itself or rather outer factors, whereas with two changes packed together you are less likely to debug the right cause in the first place (33/33/33 possibility).
+
+### Where is most of the time spent?
+
+Tests and checks provide benefits but they come with costs. Adding more gates to a pipeline will provide more points to guard against changes, if done right this will contribute a lot towards better quality. However the time for feedback is probably as much as a concern as the quality of the feedback itself, so balancing the amount of checks is important. An overview of all the builds will help to understand on which topics time is spent.
+
+### Where is the time spent in testing?
+
+Whether unit or integration tests, making sure that tests are fast will help maintaining quick feedback cycles. An overview over the different packages/files and a detailed drill down where the time is spent helps keeping slower pieces in check and finding good candidates for optimisation. As test setup, which adds considerable time to overall test runtime, is often shared between multiple tests, looking into classes of tests helps find quick wins for improvement.
+
+### What could be the first place to look at to improve test runtime?
+
+Having mentioned optimisation by classes/files in the previous question, sometimes there are those odd slow tests, and flagging those provide a quick way of improving the outliers. Also they provide an exemplary insight into the state of the code base.
 
 ## Failure
 
