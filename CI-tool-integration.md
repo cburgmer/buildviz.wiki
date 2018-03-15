@@ -12,7 +12,7 @@ Individual pipeline stages will by default be synced as jobs, and thus multiple 
 
 #### [Jenkins](http://jenkins-ci.org)
 
-There is experimental support for syncing all Jenkins builds (see `--help` for details):
+There is support for syncing all Jenkins builds (see `--help` for details):
 
     $ java -cp buildviz-x.y.z-standalone.jar buildviz.jenkins.sync http://$USER:$PW@localhost:8080
 
