@@ -2,7 +2,7 @@
 
 All examples assume you are already running the buildviz server.
 
-#### [Go.cd](http://www.go.cd)
+#### [GoCD](http://www.go.cd)
 
 Sync existing history (see `--help` for details):
 
